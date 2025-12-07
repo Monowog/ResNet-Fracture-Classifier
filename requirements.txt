@@ -1,0 +1,16 @@
+numpy
+opencv-python
+scikit-learn
+scikit-image
+matplotlib
+pandas
+scipy
+jupyter
+notebook
+kagglehub
+streamlit
+tensorflow
+torch
+torchvision
+Pillow
+
